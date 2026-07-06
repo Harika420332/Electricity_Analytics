@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboards - Electricity Analytics</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <h1 style "text-align:center;">Electricity Consumption Dashboards</h1>
+
+    <p style "text-align:center;">
+        Explore interactive dashboards showing electricity consumption trends,
+        regional analysis, and geographical insights across India (2019–2020).
+    </p>
+
+    <div style="text-align:center;margin-bottom:25px;">
+
+        <button onclick="showDashboard(1)">Dashboard 1</button>
+
+        <button onclick="showDashboard(2)">Dashboard 2</button>
+
+        <button onclick="showDashboard(3)">Dashboard 3</button>
+
+    </div>
+
+    <!-- Dashboard 1 -->
+
+    <div id="dashboard1">
+
+        <div class='tableauPlaceholder' id='viz1783331796596' style='position: relative'><noscript><a href='#'><img alt='Electricity Consumption Analysis in India (2019–2020) ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;El&#47;Electricity_Consumption_Analysis_India&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Electricity_Consumption_Analysis_India&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;El&#47;Electricity_Consumption_Analysis_India&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1783331796596');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='1677px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+
+    </div>
+
+
+    <!-- Dashboard 2 -->
+
+    <div id="dashboard2" style="display:none;">
+
+       <div class='tableauPlaceholder' id='viz1783331900173' style='position: relative'><noscript><a href='#'><img alt='Electricity Consumption Analysis ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;El&#47;Electricity_Consumption_Analysis_India&#47;Dashboard2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Electricity_Consumption_Analysis_India&#47;Dashboard2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;El&#47;Electricity_Consumption_Analysis_India&#47;Dashboard2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1783331900173');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='777px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+
+    </div>
+
+
+    <!-- Dashboard 3 -->
+
+    <div id="dashboard3" style="display:none;">
+
+        <div class='tableauPlaceholder' id='viz1783331964199' style='position: relative'><noscript><a href='#'><img alt='Regional&amp;Geographic Electricity Analysis(2019-2020) ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;El&#47;Electricity_Consumption_Analysis_India&#47;Dashboard3&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Electricity_Consumption_Analysis_India&#47;Dashboard3' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;El&#47;Electricity_Consumption_Analysis_India&#47;Dashboard3&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1783331964199');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='1177px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+
+    </div>
+
+</div>
+
+<script>
+
+function showDashboard(num){
+
+document.getElementById("dashboard1").style.display="none";
+document.getElementById("dashboard2").style.display="none";
+document.getElementById("dashboard3").style.display="none";
+
+document.getElementById("dashboard"+num).style.display="block";
+
+}
+
+</script>
+
+</body>
+
+</html>

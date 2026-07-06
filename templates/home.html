@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Home</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='css/style.css')}}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2>⚡Plugging into the Future:
+An Exploration of Electricity Consumption Patterns</h2>
+
+<ul>
+
+<li><a href="/home">Home</a></li>
+
+<li><a href="/dashboard">Dashboard</a></li>
+
+<li><a href="/story">Story</a></li>
+
+<li><a href="/about">About</a></li>
+
+<li><a href="/">Logout</a></li>
+
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h1>Electricity Consumption Analytics</h1>
+
+<p>
+Analyze electricity consumption patterns across India using interactive dashboards and Tableau Story.
+</p>
+
+<button onclick="window.location.href='/dashboard'">
+
+View Dashboard
+
+</button>
+
+<button onclick="window.location.href='/story'">
+
+View Story
+
+</button>
+
+</div>
+
+</body>
+
+</html>

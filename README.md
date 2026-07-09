@@ -38,6 +38,23 @@ The application integrates **Tableau Public** dashboards into a **Flask web appl
 
 ---
 
+## 📄 Project Documentation
+
+Click here to view the project documentation:
+
+- https://docs.google.com/document/d/1blimqcq5CQDRwopYLOloaz5bGWKnlBDP/edit?usp=sharing&ouid=110230569516257262743&rtpof=true&sd=true
+
+---
+
+## 🎥 Project Demo Video
+
+Click the link below to watch the project demonstration:
+
+https://drive.google.com/file/d/1UUvzWWePc8knhHSGlXk7IBhCYGHkLVHD/view?usp=sharing
+
+---
+
+
 # 🛠 Technologies Used
 
 ### Programming Languages
